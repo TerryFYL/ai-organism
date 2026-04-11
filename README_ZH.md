@@ -77,6 +77,20 @@
 
 ---
 
+## 相关项目
+
+本项目独立原创开发，发布后发现有其他团队在探索相似方向，从不同角度切入同一问题：
+
+| 项目 | Stars | 侧重方向 |
+|------|-------|----------|
+| [ldclabs/anda-hippocampus](https://github.com/ldclabs/anda-hippocampus) | 41 | Rust 实现的仿海马体记忆图，含三阶段睡眠巩固（NREM/REM/Pre-Wake） |
+| [kitfunso/hippo-memory](https://github.com/kitfunso/hippo-memory) | 457 | 记忆半衰期遗忘曲线 + `hippo sleep` 巩固；「好记忆的秘诀是知道该忘什么」 |
+| [Narco995/nexusforge-ai-organism](https://github.com/Narco995/nexusforge-ai-organism) | — | 同样使用「Living Organism Architecture」命名，四器官模型 + 事件总线 |
+
+**核心差异**：上述项目各自实现了一个「器官」。`ai-organism` 是目前唯一将六大系统（骨骼/神经/免疫/代谢/感觉/自主神经）统一进单一可部署架构的框架，并有真实运行证据支撑。
+
+---
+
 ## 想法与讨论
 
 这套框架目前是我个人的实践总结，没有标准答案。

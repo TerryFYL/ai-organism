@@ -77,6 +77,20 @@ Want to see what this architecture looks like in practice? Read the original art
 
 ---
 
+## Related Work
+
+This project was developed independently. After publishing, we discovered several projects exploring overlapping ideas from different angles — a sign the space is maturing:
+
+| Project | Stars | What they focus on |
+|---------|-------|--------------------|
+| [ldclabs/anda-hippocampus](https://github.com/ldclabs/anda-hippocampus) | 41 | Deep hippocampus memory graph in Rust; 3-phase sleep consolidation (NREM/REM/Pre-Wake) |
+| [kitfunso/hippo-memory](https://github.com/kitfunso/hippo-memory) | 457 | Memory half-life decay + `hippo sleep` consolidation; "good memory is knowing what to forget" |
+| [Narco995/nexusforge-ai-organism](https://github.com/Narco995/nexusforge-ai-organism) | — | Explicit "Living Organism Architecture" naming; 4-organ model with event bus |
+
+**Key difference**: those projects each implement one organ. `ai-organism` is the only framework that unifies all six systems — Skeleton, Neural, Immune, Metabolism, Sensory, and Autonomic — into a single deployable architecture with real-world evidence.
+
+---
+
 ## Discussion
 
 This framework is a personal practice summary — there are no definitive answers.
