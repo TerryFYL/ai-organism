@@ -37,11 +37,11 @@ Using this framework, I evolved my personal AI assistant from "a chatbot" into "
 
 ### Static: Six Systems Overview
 
-![AI Organism Architecture](diagrams/01_architecture.png)
+![AI Organism Architecture](diagrams/01_architecture_en.png)
 
 ### Dynamic: One Day's Data Flow
 
-![AI Organism Daily Flow](diagrams/02_flow.png)
+![AI Organism Daily Flow](diagrams/02_flow_en.png)
 
 ---
 
