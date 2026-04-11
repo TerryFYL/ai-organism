@@ -1,0 +1,49 @@
+graph TB
+    subgraph AI有机体 ["🧬 AI 有机体 · Personal AI Organism"]
+        direction TB
+
+        subgraph SEN ["感觉系统 Sensory System"]
+            E1[邮件神经\nemail_nerve.py]
+            E2[微信感知\nwechat MCP]
+            E3[信号总线\nsignal-bus.db]
+        end
+
+        subgraph SKE ["骨骼系统 Skeleton System"]
+            S1[CLAUDE.md\n全局规则]
+            S2[Skill 生态\n27 active skills]
+            S3[项目群\nProject Portfolio]
+        end
+
+        subgraph NEU ["神经系统 Neural System"]
+            N1[记忆层\nmemory/]
+            N2[Wiki 知识库\nwiki/ 113页+]
+            N3[联想图\nassociations.db]
+        end
+
+        subgraph MET ["代谢系统 Metabolism"]
+            M1[同化\nReal-time Assimilation]
+            M2[折叠\nCompression Test]
+            M3[降解\nGradual Degradation]
+        end
+
+        subgraph IMM ["免疫系统 Immune System"]
+            I1[红线规则\nRed Lines]
+            I2[安全门控\nSecurity Gate]
+            I3[零编造规则\nZero Fabrication]
+        end
+
+        subgraph AUT ["自主神经系统 Autonomic System"]
+            A1[海马体夜间巩固\n@02:00 LaunchAgent]
+            A2[邮件神经\n@08:17 Cron]
+            A3[进化引擎\nEvolution Engine]
+        end
+    end
+
+    SEN -->|信号| NEU
+    SKE -->|规则注入| IMM
+    NEU -->|知识| MET
+    MET -->|更新| NEU
+    IMM -->|约束| NEU
+    IMM -->|约束| MET
+    AUT -->|自动驱动| NEU
+    AUT -->|自动驱动| MET
