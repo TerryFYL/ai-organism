@@ -1,5 +1,7 @@
 # AI 有机体 · Personal AI Organism
 
+[English](README_EN.md) | 中文
+
 > 把 AI 助手当作一个有生命的有机体来设计——不是工具，是共生伙伴。
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
