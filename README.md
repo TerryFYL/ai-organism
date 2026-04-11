@@ -1,93 +1,93 @@
-# AI 有机体 · Personal AI Organism
+# Personal AI Organism
 
-[English](README_EN.md) | 中文
+[中文](README_ZH.md) | English
 
-> 把 AI 助手当作一个有生命的有机体来设计——不是工具，是共生伙伴。
+> Design your AI assistant as a living organism — not a tool, but a symbiotic partner.
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ---
 
-## 这是什么
+## What Is This
 
-这是一套关于「如何设计个人 AI 有机体」的概念架构，灵感来自生物学：
+This is a conceptual architecture for designing a **Personal AI Organism**, inspired by biology:
 
-- 一个有机体不是一堆功能的堆砌，而是若干**相互协作的系统**
-- 每个系统有独立职责，也有清晰的接口
-- 整体涌现出超越各部分总和的智能
+- An organism is not a pile of features — it's a set of **collaborating systems**
+- Each system has a clear responsibility and a well-defined interface
+- The whole emerges as more intelligent than the sum of its parts
 
-用这套框架，我把自己的个人 AI 助手从「一个聊天机器人」演化成了「一个持续生长的 AI 伴侣」。
-
----
-
-## 六大系统
-
-| 系统 | 生物类比 | 核心职责 |
-|------|----------|----------|
-| 🦴 骨骼系统 | Skeleton | 规则、Skill 生态、项目群——撑起有机体的形状 |
-| 🧠 神经系统 | Neural | 记忆层、Wiki 知识库、联想图——存储与检索 |
-| 🛡️ 免疫系统 | Immune | 红线规则、安全门控、零编造约束——抵抗劣化 |
-| 🔄 代谢系统 | Metabolism | 同化、折叠测试、降解——知识的新陈代谢 |
-| 📡 感觉系统 | Sensory | 邮件神经、微信感知、信号总线——感知外部世界 |
-| ⚙️ 自主神经系统 | Autonomic | 海马体夜间巩固、进化引擎、定时任务——自主运行 |
+Using this framework, I evolved my personal AI assistant from "a chatbot" into "a continuously growing AI companion."
 
 ---
 
-## 架构图
+## Six Biological Systems
 
-### 静态架构：六大系统全景
-
-![AI 有机体架构](diagrams/01_architecture.png)
-
-### 动态流程：一日数据流
-
-![AI 有机体一日数据流](diagrams/02_flow.png)
-
----
-
-## 核心设计原则
-
-**1. 生物学隐喻不是装饰，是约束**
-
-每个系统必须能回答：「你的代谢产物是什么？你的自愈机制是什么？」——这逼迫设计更完整。
-
-**2. 感知与执行分离**
-
-感觉系统只负责采集信号，不做判断。免疫系统只负责过滤，不做存储。职责清晰才能独立演化。
-
-**3. 自主神经是核心护城河**
-
-能在你睡觉时自主运行的系统，才算真正的有机体。白天的交互是显意识，夜间的巩固是潜意识。
-
-**4. 代谢 = 知识的生死**
-
-不只是「存知识」，还要让知识经历同化→折叠→降解的完整生命周期。否则记忆只会越来越臃肿。
-
-**5. 免疫先于智能**
-
-再聪明的系统，如果没有红线约束和零编造规则，就会在无人监督时产生幻觉性输出。免疫系统是基础设施，不是可选项。
+| System | Biological Analogy | Core Responsibility |
+|--------|--------------------|---------------------|
+| 🦴 Skeleton | Skeleton | Rules, Skill ecosystem, project portfolio — defines the organism's shape |
+| 🧠 Neural | Brain | Memory layer, Wiki knowledge base, association graph — storage & retrieval |
+| 🛡️ Immune | Immune | Red lines, security gates, zero-fabrication rules — resists degradation |
+| 🔄 Metabolism | Metabolism | Assimilation, compression test, degradation — knowledge lifecycle |
+| 📡 Sensory | Sensory | Email nerve, messaging perception, signal bus — senses the external world |
+| ⚙️ Autonomic | Autonomic Nervous | Hippocampus consolidation, evolution engine, cron jobs — runs itself |
 
 ---
 
-## 扩展阅读
+## Architecture Diagrams
 
-这套架构在实际使用中长什么样子？读这篇公众号文章：
+### Static: Six Systems Overview
 
-**[凌晨两点，我的 AI 系统开始自己做梦](https://mp.weixin.qq.com/s/Q6Nii5aFTBAPibpzfWVRdQ)**
+![AI Organism Architecture](diagrams/01_architecture_en.png)
 
----
+### Dynamic: One Day's Data Flow
 
-## 想法与讨论
-
-这套框架目前是我个人的实践总结，没有标准答案。
-
-欢迎 Issue 讨论：
-- 你会怎么设计你的「代谢系统」？
-- 「免疫系统」的红线应该写在哪里、由谁维护？
-- 「自主神经系统」在不同 AI 平台上如何实现？
+![AI Organism Daily Flow](diagrams/02_flow_en.png)
 
 ---
 
-## 许可证
+## Core Design Principles
+
+**1. The biological metaphor is a constraint, not decoration**
+
+Every system must answer: "What are your metabolic byproducts? What is your self-healing mechanism?" — this forces a more complete design.
+
+**2. Perception and execution are separate**
+
+The Sensory system only collects signals — it never judges. The Immune system only filters — it never stores. Clear responsibilities enable independent evolution.
+
+**3. The Autonomic system is the core moat**
+
+A system that runs while you sleep is a true organism. Daytime interactions are the conscious mind; nightly consolidation is the subconscious.
+
+**4. Metabolism = the life and death of knowledge**
+
+Don't just store knowledge — let it go through the full lifecycle: assimilation → compression test → degradation. Without this, memory only grows and never shrinks.
+
+**5. Immunity before intelligence**
+
+No matter how smart the system, without red-line constraints and zero-fabrication rules, it will produce hallucinated outputs when unsupervised. The Immune system is infrastructure, not optional.
+
+---
+
+## Further Reading
+
+Want to see what this architecture looks like in practice? Read the original article (Chinese):
+
+**[2 AM: My AI System Started Dreaming on Its Own](https://mp.weixin.qq.com/s/Q6Nii5aFTBAPibpzfWVRdQ)**
+
+---
+
+## Discussion
+
+This framework is a personal practice summary — there are no definitive answers.
+
+Open an Issue to discuss:
+- How would you design your own Metabolism system?
+- Where should the Immune system's red lines live, and who maintains them?
+- How do you implement the Autonomic system on different AI platforms?
+
+---
+
+## License
 
 [CC-BY-SA 4.0](LICENSE) · TerryFYL · 2026
