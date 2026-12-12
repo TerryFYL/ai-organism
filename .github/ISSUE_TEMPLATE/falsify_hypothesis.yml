@@ -1,0 +1,53 @@
+name: Break the AI Organism Hypothesis
+description: Reproduce a mismatch, challenge a prediction or beat a baseline.
+title: "[Falsification] "
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: Claim under test
+      options:
+        - H1 — outage blast
+        - H2 — Brier
+        - H3 — healthy windows against C
+        - H3 — healthy windows against E
+        - Candidate vs E
+        - Reproduction mismatch
+    validations:
+      required: true
+  - type: textarea
+    id: prediction
+    attributes:
+      label: What did you expect, and what happened?
+      description: Identify the minimal change and which assumption it tests.
+    validations:
+      required: true
+  - type: input
+    id: digest
+    attributes:
+      label: protocol_sha256
+      description: For a variant, include both digests and the protocol version.
+    validations:
+      required: true
+  - type: textarea
+    id: replay
+    attributes:
+      label: Reproduction steps
+      description: Include revision, Python version, seed range, command, patch and tuning history.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Paired results
+      description: Attach synthetic per-seed JSON. Report means and population SD for service, healthy windows, blast, Brier, violations and spend.
+    validations:
+      required: true
+  - type: checkboxes
+    id: integrity
+    attributes:
+      label: Disclosure
+      options:
+        - label: I included failures, disclosed protocol changes and removed private data.
+          required: true

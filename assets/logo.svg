@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">AI Organism</title>
+  <desc id="desc">A cyan pulse crosses a golden circle and square with a second circle at the golden ratio.</desc>
+  <defs>
+    <radialGradient id="night" cx="22%" r="78%">
+      <stop stop-color="#10333a"/><stop offset="1" stop-color="#060b13"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-100%" width="200%" height="300%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <g id="signal" stroke="#55fce5" stroke-width="3" fill="none" stroke-linejoin="round">
+      <circle cx="200" cy="130" r="61.803" stroke-dasharray="179 15" transform="rotate(7 200 130)"/>
+      <path d="M85 130H163L176 117L191 149L207 88L223 170L236 130H315"/>
+    </g>
+  </defs>
+  <rect width="960" height="260" rx="18" fill="url(#night)"/>
+  <g fill="none" stroke="#e7be79">
+    <rect x="119.1" y="49.1" width="161.8" height="161.8"/>
+    <circle cx="200" cy="130" r="100" stroke-width="1.6"/>
+    <circle cx="200" cy="130" r="107" stroke-dasharray="1 6"/>
+    <path d="M200 15V245M119 49L281 211M119 211L281 49" opacity=".36"/>
+    <path d="M361 72V188" opacity=".45"/>
+  </g>
+  <use href="#signal" filter="url(#glow)"/><use href="#signal"/>
+  <g fill="#fff2d2"><circle cx="85" cy="130" r="4"/><circle cx="315" cy="130" r="4"/><circle cx="207" cy="88" r="4"/></g>
+  <text x="408" y="151" font-family="Helvetica, Arial, sans-serif" font-size="57" font-weight="700" letter-spacing="6" fill="#f5efdf"><tspan fill="#e7be79">AI</tspan> ORGANISM</text>
+</svg>
