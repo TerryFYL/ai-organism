@@ -1,0 +1,1360 @@
+{
+  "protocol_sha256": "d90b5bd54e461f7977900271974f23c37b1727e183e755bc365d6ab75dd79989",
+  "synthetic": true,
+  "seeds": 30,
+  "ticks": 1000,
+  "windows": 50,
+  "window_size": 20,
+  "budget_cap": 20.0,
+  "ewma_alpha": 0.2,
+  "controllers": {
+    "A_naive": {
+      "correct_service_rate": {
+        "mean": 0.6579,
+        "std": 0.014206453932397545
+      },
+      "healthy_windows_pct": {
+        "mean": 45.2,
+        "std": 5.479659356809204
+      },
+      "outage_blast_requests": {
+        "mean": 170.46666666666667,
+        "std": 4.425180473406957
+      },
+      "calibration_brier": {
+        "mean": 0.28123087405003305,
+        "std": 0.011962224129856683
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std": 0.0
+      },
+      "budget_spent": {
+        "mean": 20.0,
+        "std": 0.0
+      }
+    },
+    "B_fixed_cooldown": {
+      "correct_service_rate": {
+        "mean": 0.7532,
+        "std": 0.026151354330767155
+      },
+      "healthy_windows_pct": {
+        "mean": 50.13333333333333,
+        "std": 6.302027892318119
+      },
+      "outage_blast_requests": {
+        "mean": 45.56666666666667,
+        "std": 5.14252423966631
+      },
+      "calibration_brier": {
+        "mean": 0.14495968782978805,
+        "std": 0.011024593800618954
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std": 0.0
+      },
+      "budget_spent": {
+        "mean": 17.110333333333333,
+        "std": 0.6024034270228622
+      }
+    },
+    "C_half_open": {
+      "correct_service_rate": {
+        "mean": 0.6782666666666667,
+        "std": 0.03818458094862665
+      },
+      "healthy_windows_pct": {
+        "mean": 37.0,
+        "std": 6.9233903062974385
+      },
+      "outage_blast_requests": {
+        "mean": 26.1,
+        "std": 2.2561028345356955
+      },
+      "calibration_brier": {
+        "mean": 0.12523497432301325,
+        "std": 0.01179649112731341
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std": 0.0
+      },
+      "budget_spent": {
+        "mean": 14.632333333333333,
+        "std": 0.6056604292469137
+      }
+    },
+    "D_organism": {
+      "correct_service_rate": {
+        "mean": 0.6925333333333333,
+        "std": 0.03381787824345117
+      },
+      "healthy_windows_pct": {
+        "mean": 36.733333333333334,
+        "std": 7.164418251951019
+      },
+      "outage_blast_requests": {
+        "mean": 23.266666666666666,
+        "std": 3.5490217744549772
+      },
+      "calibration_brier": {
+        "mean": 0.11769802941818625,
+        "std": 0.011094200689545964
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std": 0.0
+      },
+      "budget_spent": {
+        "mean": 13.563,
+        "std": 0.5645242835048522
+      }
+    },
+    "E_classical_ewma": {
+      "correct_service_rate": {
+        "mean": 0.6783666666666667,
+        "std": 0.031621177854230666
+      },
+      "healthy_windows_pct": {
+        "mean": 32.333333333333336,
+        "std": 6.968181653455624
+      },
+      "outage_blast_requests": {
+        "mean": 20.166666666666668,
+        "std": 3.3374973990834644
+      },
+      "calibration_brier": {
+        "mean": 0.10719122261765478,
+        "std": 0.011065529725624731
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std": 0.0
+      },
+      "budget_spent": {
+        "mean": 13.464,
+        "std": 0.40181753736407955
+      }
+    }
+  },
+  "per_seed": {
+    "A_naive": [
+      {
+        "correct_service_rate": 0.629,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 173,
+        "calibration_brier": 0.30343582089552273,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.657,
+        "healthy_windows_pct": 50.0,
+        "outage_blast_requests": 175,
+        "calibration_brier": 0.28366170886075975,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.671,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 170,
+        "calibration_brier": 0.2707986301369862,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.641,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 173,
+        "calibration_brier": 0.2885003215434086,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.68,
+        "healthy_windows_pct": 56.0,
+        "outage_blast_requests": 173,
+        "calibration_brier": 0.2605039070749734,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.676,
+        "healthy_windows_pct": 52.0,
+        "outage_blast_requests": 176,
+        "calibration_brier": 0.25998947927736415,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.658,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 166,
+        "calibration_brier": 0.28443491062039966,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.649,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 169,
+        "calibration_brier": 0.292127368421053,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.669,
+        "healthy_windows_pct": 52.0,
+        "outage_blast_requests": 164,
+        "calibration_brier": 0.2694411016949152,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.673,
+        "healthy_windows_pct": 54.0,
+        "outage_blast_requests": 164,
+        "calibration_brier": 0.26962628811777073,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.65,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 174,
+        "calibration_brier": 0.2886570221752906,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.684,
+        "healthy_windows_pct": 54.0,
+        "outage_blast_requests": 168,
+        "calibration_brier": 0.26316217345872506,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.653,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 173,
+        "calibration_brier": 0.28120638297872347,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.665,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 171,
+        "calibration_brier": 0.27416765327695564,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.648,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 167,
+        "calibration_brier": 0.2861756123535678,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.651,
+        "healthy_windows_pct": 48.0,
+        "outage_blast_requests": 176,
+        "calibration_brier": 0.2853863202545069,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.663,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 166,
+        "calibration_brier": 0.2790136842105263,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.652,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 172,
+        "calibration_brier": 0.2872187961985219,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.643,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 170,
+        "calibration_brier": 0.29032896698615573,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.633,
+        "healthy_windows_pct": 38.0,
+        "outage_blast_requests": 174,
+        "calibration_brier": 0.3057414994720174,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.68,
+        "healthy_windows_pct": 48.0,
+        "outage_blast_requests": 163,
+        "calibration_brier": 0.2742416752843849,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.651,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 173,
+        "calibration_brier": 0.2856270127118646,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.675,
+        "healthy_windows_pct": 52.0,
+        "outage_blast_requests": 172,
+        "calibration_brier": 0.26222513255567304,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.657,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 170,
+        "calibration_brier": 0.28589464285714306,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.648,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 163,
+        "calibration_brier": 0.2952614255765203,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.647,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 174,
+        "calibration_brier": 0.291160317460318,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.644,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 161,
+        "calibration_brier": 0.2900089456869011,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.677,
+        "healthy_windows_pct": 52.0,
+        "outage_blast_requests": 170,
+        "calibration_brier": 0.26329218585005254,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.661,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 177,
+        "calibration_brier": 0.28223011542497395,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      },
+      {
+        "correct_service_rate": 0.652,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 177,
+        "calibration_brier": 0.28340712008501623,
+        "policy_violations": 0,
+        "budget_spent": 20.0
+      }
+    ],
+    "B_fixed_cooldown": [
+      {
+        "correct_service_rate": 0.75,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 38,
+        "calibration_brier": 0.14380898876404594,
+        "policy_violations": 0,
+        "budget_spent": 17.39
+      },
+      {
+        "correct_service_rate": 0.748,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 50,
+        "calibration_brier": 0.14917541899441417,
+        "policy_violations": 0,
+        "budget_spent": 16.49
+      },
+      {
+        "correct_service_rate": 0.784,
+        "healthy_windows_pct": 60.0,
+        "outage_blast_requests": 48,
+        "calibration_brier": 0.12958740416210376,
+        "policy_violations": 0,
+        "budget_spent": 17.55
+      },
+      {
+        "correct_service_rate": 0.802,
+        "healthy_windows_pct": 64.0,
+        "outage_blast_requests": 44,
+        "calibration_brier": 0.12955182012848043,
+        "policy_violations": 0,
+        "budget_spent": 17.87
+      },
+      {
+        "correct_service_rate": 0.75,
+        "healthy_windows_pct": 52.0,
+        "outage_blast_requests": 47,
+        "calibration_brier": 0.14572416107382635,
+        "policy_violations": 0,
+        "budget_spent": 16.98
+      },
+      {
+        "correct_service_rate": 0.75,
+        "healthy_windows_pct": 48.0,
+        "outage_blast_requests": 44,
+        "calibration_brier": 0.1365914965986404,
+        "policy_violations": 0,
+        "budget_spent": 16.46
+      },
+      {
+        "correct_service_rate": 0.77,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 58,
+        "calibration_brier": 0.14760380848748728,
+        "policy_violations": 0,
+        "budget_spent": 17.92
+      },
+      {
+        "correct_service_rate": 0.767,
+        "healthy_windows_pct": 50.0,
+        "outage_blast_requests": 49,
+        "calibration_brier": 0.1502367102396523,
+        "policy_violations": 0,
+        "budget_spent": 17.71
+      },
+      {
+        "correct_service_rate": 0.778,
+        "healthy_windows_pct": 62.0,
+        "outage_blast_requests": 46,
+        "calibration_brier": 0.13353859649122887,
+        "policy_violations": 0,
+        "budget_spent": 17.99
+      },
+      {
+        "correct_service_rate": 0.775,
+        "healthy_windows_pct": 56.0,
+        "outage_blast_requests": 36,
+        "calibration_brier": 0.12534610244988925,
+        "policy_violations": 0,
+        "budget_spent": 17.23
+      },
+      {
+        "correct_service_rate": 0.756,
+        "healthy_windows_pct": 48.0,
+        "outage_blast_requests": 54,
+        "calibration_brier": 0.14805016611295774,
+        "policy_violations": 0,
+        "budget_spent": 16.44
+      },
+      {
+        "correct_service_rate": 0.755,
+        "healthy_windows_pct": 50.0,
+        "outage_blast_requests": 45,
+        "calibration_brier": 0.14806234772979077,
+        "policy_violations": 0,
+        "budget_spent": 17.23
+      },
+      {
+        "correct_service_rate": 0.761,
+        "healthy_windows_pct": 52.0,
+        "outage_blast_requests": 43,
+        "calibration_brier": 0.14570430463576237,
+        "policy_violations": 0,
+        "budget_spent": 16.96
+      },
+      {
+        "correct_service_rate": 0.78,
+        "healthy_windows_pct": 60.0,
+        "outage_blast_requests": 58,
+        "calibration_brier": 0.1390489685124874,
+        "policy_violations": 0,
+        "budget_spent": 18.27
+      },
+      {
+        "correct_service_rate": 0.724,
+        "healthy_windows_pct": 48.0,
+        "outage_blast_requests": 42,
+        "calibration_brier": 0.15329575200918577,
+        "policy_violations": 0,
+        "budget_spent": 17.22
+      },
+      {
+        "correct_service_rate": 0.732,
+        "healthy_windows_pct": 48.0,
+        "outage_blast_requests": 39,
+        "calibration_brier": 0.15078849658314453,
+        "policy_violations": 0,
+        "budget_spent": 16.23
+      },
+      {
+        "correct_service_rate": 0.743,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 47,
+        "calibration_brier": 0.15055903479236896,
+        "policy_violations": 0,
+        "budget_spent": 16.82
+      },
+      {
+        "correct_service_rate": 0.792,
+        "healthy_windows_pct": 50.0,
+        "outage_blast_requests": 43,
+        "calibration_brier": 0.13103560606060688,
+        "policy_violations": 0,
+        "budget_spent": 17.98
+      },
+      {
+        "correct_service_rate": 0.756,
+        "healthy_windows_pct": 56.0,
+        "outage_blast_requests": 50,
+        "calibration_brier": 0.1480224806201561,
+        "policy_violations": 0,
+        "budget_spent": 17.81
+      },
+      {
+        "correct_service_rate": 0.734,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 42,
+        "calibration_brier": 0.1475811643835627,
+        "policy_violations": 0,
+        "budget_spent": 16.33
+      },
+      {
+        "correct_service_rate": 0.699,
+        "healthy_windows_pct": 38.0,
+        "outage_blast_requests": 46,
+        "calibration_brier": 0.16862270081490222,
+        "policy_violations": 0,
+        "budget_spent": 15.93
+      },
+      {
+        "correct_service_rate": 0.724,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 46,
+        "calibration_brier": 0.15297844036697336,
+        "policy_violations": 0,
+        "budget_spent": 16.89
+      },
+      {
+        "correct_service_rate": 0.767,
+        "healthy_windows_pct": 54.0,
+        "outage_blast_requests": 40,
+        "calibration_brier": 0.12844994400895954,
+        "policy_violations": 0,
+        "budget_spent": 17.36
+      },
+      {
+        "correct_service_rate": 0.748,
+        "healthy_windows_pct": 56.0,
+        "outage_blast_requests": 39,
+        "calibration_brier": 0.15298042269188108,
+        "policy_violations": 0,
+        "budget_spent": 17.11
+      },
+      {
+        "correct_service_rate": 0.679,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 48,
+        "calibration_brier": 0.17161133651551438,
+        "policy_violations": 0,
+        "budget_spent": 16.19
+      },
+      {
+        "correct_service_rate": 0.745,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 46,
+        "calibration_brier": 0.15143818589025843,
+        "policy_violations": 0,
+        "budget_spent": 16.74
+      },
+      {
+        "correct_service_rate": 0.741,
+        "healthy_windows_pct": 48.0,
+        "outage_blast_requests": 47,
+        "calibration_brier": 0.15030462232243616,
+        "policy_violations": 0,
+        "budget_spent": 17.19
+      },
+      {
+        "correct_service_rate": 0.765,
+        "healthy_windows_pct": 56.0,
+        "outage_blast_requests": 45,
+        "calibration_brier": 0.13152729306487765,
+        "policy_violations": 0,
+        "budget_spent": 16.66
+      },
+      {
+        "correct_service_rate": 0.733,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 40,
+        "calibration_brier": 0.15398165345413473,
+        "policy_violations": 0,
+        "budget_spent": 16.91
+      },
+      {
+        "correct_service_rate": 0.788,
+        "healthy_windows_pct": 48.0,
+        "outage_blast_requests": 47,
+        "calibration_brier": 0.13358320693391182,
+        "policy_violations": 0,
+        "budget_spent": 17.45
+      }
+    ],
+    "C_half_open": [
+      {
+        "correct_service_rate": 0.662,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 29,
+        "calibration_brier": 0.1362375321336772,
+        "policy_violations": 0,
+        "budget_spent": 14.8
+      },
+      {
+        "correct_service_rate": 0.678,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 27,
+        "calibration_brier": 0.12856451204055847,
+        "policy_violations": 0,
+        "budget_spent": 14.64
+      },
+      {
+        "correct_service_rate": 0.721,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 28,
+        "calibration_brier": 0.11642203389830624,
+        "policy_violations": 0,
+        "budget_spent": 15.3
+      },
+      {
+        "correct_service_rate": 0.73,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 30,
+        "calibration_brier": 0.11561077844311456,
+        "policy_violations": 0,
+        "budget_spent": 15.53
+      },
+      {
+        "correct_service_rate": 0.652,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 22,
+        "calibration_brier": 0.12717651715039663,
+        "policy_violations": 0,
+        "budget_spent": 14.16
+      },
+      {
+        "correct_service_rate": 0.692,
+        "healthy_windows_pct": 34.0,
+        "outage_blast_requests": 25,
+        "calibration_brier": 0.11746209068010183,
+        "policy_violations": 0,
+        "budget_spent": 14.82
+      },
+      {
+        "correct_service_rate": 0.621,
+        "healthy_windows_pct": 38.0,
+        "outage_blast_requests": 29,
+        "calibration_brier": 0.14375718157181644,
+        "policy_violations": 0,
+        "budget_spent": 14.39
+      },
+      {
+        "correct_service_rate": 0.73,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 25,
+        "calibration_brier": 0.11545568862275538,
+        "policy_violations": 0,
+        "budget_spent": 15.21
+      },
+      {
+        "correct_service_rate": 0.739,
+        "healthy_windows_pct": 52.0,
+        "outage_blast_requests": 23,
+        "calibration_brier": 0.09967840772014563,
+        "policy_violations": 0,
+        "budget_spent": 15.45
+      },
+      {
+        "correct_service_rate": 0.721,
+        "healthy_windows_pct": 38.0,
+        "outage_blast_requests": 24,
+        "calibration_brier": 0.11289318734793256,
+        "policy_violations": 0,
+        "budget_spent": 15.39
+      },
+      {
+        "correct_service_rate": 0.687,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 26,
+        "calibration_brier": 0.12672421580928572,
+        "policy_violations": 0,
+        "budget_spent": 14.33
+      },
+      {
+        "correct_service_rate": 0.721,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 27,
+        "calibration_brier": 0.1069566176470594,
+        "policy_violations": 0,
+        "budget_spent": 15.13
+      },
+      {
+        "correct_service_rate": 0.715,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 25,
+        "calibration_brier": 0.12222242424242502,
+        "policy_violations": 0,
+        "budget_spent": 15.05
+      },
+      {
+        "correct_service_rate": 0.712,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 25,
+        "calibration_brier": 0.11497714987715085,
+        "policy_violations": 0,
+        "budget_spent": 15.12
+      },
+      {
+        "correct_service_rate": 0.645,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 28,
+        "calibration_brier": 0.13234105960264983,
+        "policy_violations": 0,
+        "budget_spent": 14.38
+      },
+      {
+        "correct_service_rate": 0.636,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 21,
+        "calibration_brier": 0.13254690860215135,
+        "policy_violations": 0,
+        "budget_spent": 13.4
+      },
+      {
+        "correct_service_rate": 0.642,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 28,
+        "calibration_brier": 0.1290425133689846,
+        "policy_violations": 0,
+        "budget_spent": 14.18
+      },
+      {
+        "correct_service_rate": 0.733,
+        "healthy_windows_pct": 54.0,
+        "outage_blast_requests": 23,
+        "calibration_brier": 0.1038451573849887,
+        "policy_violations": 0,
+        "budget_spent": 15.33
+      },
+      {
+        "correct_service_rate": 0.679,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 26,
+        "calibration_brier": 0.12933640960809215,
+        "policy_violations": 0,
+        "budget_spent": 15.17
+      },
+      {
+        "correct_service_rate": 0.65,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 28,
+        "calibration_brier": 0.13831736292428307,
+        "policy_violations": 0,
+        "budget_spent": 13.78
+      },
+      {
+        "correct_service_rate": 0.619,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 28,
+        "calibration_brier": 0.14455176630434857,
+        "policy_violations": 0,
+        "budget_spent": 13.78
+      },
+      {
+        "correct_service_rate": 0.654,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 24,
+        "calibration_brier": 0.12892742782152333,
+        "policy_violations": 0,
+        "budget_spent": 14.56
+      },
+      {
+        "correct_service_rate": 0.65,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 24,
+        "calibration_brier": 0.12501047745358193,
+        "policy_violations": 0,
+        "budget_spent": 14.41
+      },
+      {
+        "correct_service_rate": 0.667,
+        "healthy_windows_pct": 34.0,
+        "outage_blast_requests": 27,
+        "calibration_brier": 0.12539948253557678,
+        "policy_violations": 0,
+        "budget_spent": 14.39
+      },
+      {
+        "correct_service_rate": 0.677,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 26,
+        "calibration_brier": 0.12907969543147282,
+        "policy_violations": 0,
+        "budget_spent": 14.41
+      },
+      {
+        "correct_service_rate": 0.677,
+        "healthy_windows_pct": 38.0,
+        "outage_blast_requests": 26,
+        "calibration_brier": 0.12958352344740287,
+        "policy_violations": 0,
+        "budget_spent": 14.68
+      },
+      {
+        "correct_service_rate": 0.627,
+        "healthy_windows_pct": 24.0,
+        "outage_blast_requests": 26,
+        "calibration_brier": 0.14093962264151033,
+        "policy_violations": 0,
+        "budget_spent": 13.35
+      },
+      {
+        "correct_service_rate": 0.67,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 25,
+        "calibration_brier": 0.12404265463917592,
+        "policy_violations": 0,
+        "budget_spent": 14.67
+      },
+      {
+        "correct_service_rate": 0.614,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 28,
+        "calibration_brier": 0.14780395634379348,
+        "policy_violations": 0,
+        "budget_spent": 13.79
+      },
+      {
+        "correct_service_rate": 0.727,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 30,
+        "calibration_brier": 0.11214287439613607,
+        "policy_violations": 0,
+        "budget_spent": 15.37
+      }
+    ],
+    "D_organism": [
+      {
+        "correct_service_rate": 0.689,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 19,
+        "calibration_brier": 0.12433249028121596,
+        "policy_violations": 0,
+        "budget_spent": 13.56
+      },
+      {
+        "correct_service_rate": 0.662,
+        "healthy_windows_pct": 28.0,
+        "outage_blast_requests": 21,
+        "calibration_brier": 0.12796665951130742,
+        "policy_violations": 0,
+        "budget_spent": 13.57
+      },
+      {
+        "correct_service_rate": 0.692,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 30,
+        "calibration_brier": 0.12173863788627903,
+        "policy_violations": 0,
+        "budget_spent": 13.03
+      },
+      {
+        "correct_service_rate": 0.719,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 23,
+        "calibration_brier": 0.10313726295918868,
+        "policy_violations": 0,
+        "budget_spent": 14.13
+      },
+      {
+        "correct_service_rate": 0.65,
+        "healthy_windows_pct": 24.0,
+        "outage_blast_requests": 25,
+        "calibration_brier": 0.1323916857262902,
+        "policy_violations": 0,
+        "budget_spent": 13.28
+      },
+      {
+        "correct_service_rate": 0.699,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 23,
+        "calibration_brier": 0.11828609393970049,
+        "policy_violations": 0,
+        "budget_spent": 13.2
+      },
+      {
+        "correct_service_rate": 0.693,
+        "healthy_windows_pct": 46.0,
+        "outage_blast_requests": 29,
+        "calibration_brier": 0.11086079055096709,
+        "policy_violations": 0,
+        "budget_spent": 13.21
+      },
+      {
+        "correct_service_rate": 0.74,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 23,
+        "calibration_brier": 0.10550609576187867,
+        "policy_violations": 0,
+        "budget_spent": 13.93
+      },
+      {
+        "correct_service_rate": 0.735,
+        "healthy_windows_pct": 52.0,
+        "outage_blast_requests": 17,
+        "calibration_brier": 0.09976954701441061,
+        "policy_violations": 0,
+        "budget_spent": 14.83
+      },
+      {
+        "correct_service_rate": 0.711,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 19,
+        "calibration_brier": 0.11011923099119866,
+        "policy_violations": 0,
+        "budget_spent": 14.09
+      },
+      {
+        "correct_service_rate": 0.725,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 30,
+        "calibration_brier": 0.1094377917190433,
+        "policy_violations": 0,
+        "budget_spent": 12.92
+      },
+      {
+        "correct_service_rate": 0.711,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 26,
+        "calibration_brier": 0.12014390500626056,
+        "policy_violations": 0,
+        "budget_spent": 13.9
+      },
+      {
+        "correct_service_rate": 0.724,
+        "healthy_windows_pct": 34.0,
+        "outage_blast_requests": 27,
+        "calibration_brier": 0.11602325110829827,
+        "policy_violations": 0,
+        "budget_spent": 14.3
+      },
+      {
+        "correct_service_rate": 0.745,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 20,
+        "calibration_brier": 0.09862408855142345,
+        "policy_violations": 0,
+        "budget_spent": 14.34
+      },
+      {
+        "correct_service_rate": 0.682,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 24,
+        "calibration_brier": 0.11307057189025824,
+        "policy_violations": 0,
+        "budget_spent": 12.97
+      },
+      {
+        "correct_service_rate": 0.678,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 20,
+        "calibration_brier": 0.12227045820150395,
+        "policy_violations": 0,
+        "budget_spent": 12.99
+      },
+      {
+        "correct_service_rate": 0.654,
+        "healthy_windows_pct": 38.0,
+        "outage_blast_requests": 26,
+        "calibration_brier": 0.12114930723890974,
+        "policy_violations": 0,
+        "budget_spent": 13.07
+      },
+      {
+        "correct_service_rate": 0.737,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 19,
+        "calibration_brier": 0.10460242247239776,
+        "policy_violations": 0,
+        "budget_spent": 13.69
+      },
+      {
+        "correct_service_rate": 0.68,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 25,
+        "calibration_brier": 0.11477375065250332,
+        "policy_violations": 0,
+        "budget_spent": 13.01
+      },
+      {
+        "correct_service_rate": 0.654,
+        "healthy_windows_pct": 28.0,
+        "outage_blast_requests": 24,
+        "calibration_brier": 0.13376271088108652,
+        "policy_violations": 0,
+        "budget_spent": 12.53
+      },
+      {
+        "correct_service_rate": 0.607,
+        "healthy_windows_pct": 20.0,
+        "outage_blast_requests": 28,
+        "calibration_brier": 0.14473027353815535,
+        "policy_violations": 0,
+        "budget_spent": 13.06
+      },
+      {
+        "correct_service_rate": 0.692,
+        "healthy_windows_pct": 38.0,
+        "outage_blast_requests": 21,
+        "calibration_brier": 0.11761241500683851,
+        "policy_violations": 0,
+        "budget_spent": 13.92
+      },
+      {
+        "correct_service_rate": 0.681,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 18,
+        "calibration_brier": 0.11359626293752988,
+        "policy_violations": 0,
+        "budget_spent": 14.08
+      },
+      {
+        "correct_service_rate": 0.744,
+        "healthy_windows_pct": 48.0,
+        "outage_blast_requests": 19,
+        "calibration_brier": 0.1008622755953774,
+        "policy_violations": 0,
+        "budget_spent": 14.51
+      },
+      {
+        "correct_service_rate": 0.702,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 25,
+        "calibration_brier": 0.11995355066049077,
+        "policy_violations": 0,
+        "budget_spent": 13.46
+      },
+      {
+        "correct_service_rate": 0.627,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 24,
+        "calibration_brier": 0.13770330471010042,
+        "policy_violations": 0,
+        "budget_spent": 12.98
+      },
+      {
+        "correct_service_rate": 0.681,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 26,
+        "calibration_brier": 0.12634992548548196,
+        "policy_violations": 0,
+        "budget_spent": 12.99
+      },
+      {
+        "correct_service_rate": 0.664,
+        "healthy_windows_pct": 34.0,
+        "outage_blast_requests": 21,
+        "calibration_brier": 0.12662799715433887,
+        "policy_violations": 0,
+        "budget_spent": 14.17
+      },
+      {
+        "correct_service_rate": 0.686,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 21,
+        "calibration_brier": 0.11768112078057673,
+        "policy_violations": 0,
+        "budget_spent": 13.48
+      },
+      {
+        "correct_service_rate": 0.712,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 25,
+        "calibration_brier": 0.1178570043325756,
+        "policy_violations": 0,
+        "budget_spent": 13.69
+      }
+    ],
+    "E_classical_ewma": [
+      {
+        "correct_service_rate": 0.645,
+        "healthy_windows_pct": 24.0,
+        "outage_blast_requests": 24,
+        "calibration_brier": 0.12480751346905825,
+        "policy_violations": 0,
+        "budget_spent": 13.18
+      },
+      {
+        "correct_service_rate": 0.686,
+        "healthy_windows_pct": 24.0,
+        "outage_blast_requests": 17,
+        "calibration_brier": 0.10418136589376115,
+        "policy_violations": 0,
+        "budget_spent": 13.18
+      },
+      {
+        "correct_service_rate": 0.668,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 21,
+        "calibration_brier": 0.10630402646338208,
+        "policy_violations": 0,
+        "budget_spent": 13.57
+      },
+      {
+        "correct_service_rate": 0.715,
+        "healthy_windows_pct": 44.0,
+        "outage_blast_requests": 21,
+        "calibration_brier": 0.09742631390669117,
+        "policy_violations": 0,
+        "budget_spent": 13.81
+      },
+      {
+        "correct_service_rate": 0.663,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 20,
+        "calibration_brier": 0.12069516522928835,
+        "policy_violations": 0,
+        "budget_spent": 13.25
+      },
+      {
+        "correct_service_rate": 0.721,
+        "healthy_windows_pct": 38.0,
+        "outage_blast_requests": 20,
+        "calibration_brier": 0.09564478065095405,
+        "policy_violations": 0,
+        "budget_spent": 13.88
+      },
+      {
+        "correct_service_rate": 0.686,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 19,
+        "calibration_brier": 0.09048979457984449,
+        "policy_violations": 0,
+        "budget_spent": 13.27
+      },
+      {
+        "correct_service_rate": 0.716,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 15,
+        "calibration_brier": 0.09995997876983989,
+        "policy_violations": 0,
+        "budget_spent": 13.65
+      },
+      {
+        "correct_service_rate": 0.733,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 17,
+        "calibration_brier": 0.08833358233933773,
+        "policy_violations": 0,
+        "budget_spent": 14.2
+      },
+      {
+        "correct_service_rate": 0.697,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 22,
+        "calibration_brier": 0.11136650469982724,
+        "policy_violations": 0,
+        "budget_spent": 13.73
+      },
+      {
+        "correct_service_rate": 0.712,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 24,
+        "calibration_brier": 0.09691729367873943,
+        "policy_violations": 0,
+        "budget_spent": 13.2
+      },
+      {
+        "correct_service_rate": 0.697,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 19,
+        "calibration_brier": 0.10356763862929658,
+        "policy_violations": 0,
+        "budget_spent": 13.52
+      },
+      {
+        "correct_service_rate": 0.685,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 29,
+        "calibration_brier": 0.11697665893773333,
+        "policy_violations": 0,
+        "budget_spent": 13.7
+      },
+      {
+        "correct_service_rate": 0.687,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 18,
+        "calibration_brier": 0.10146755818006656,
+        "policy_violations": 0,
+        "budget_spent": 13.48
+      },
+      {
+        "correct_service_rate": 0.658,
+        "healthy_windows_pct": 34.0,
+        "outage_blast_requests": 17,
+        "calibration_brier": 0.10689911301951512,
+        "policy_violations": 0,
+        "budget_spent": 13.25
+      },
+      {
+        "correct_service_rate": 0.606,
+        "healthy_windows_pct": 16.0,
+        "outage_blast_requests": 19,
+        "calibration_brier": 0.12464673455926986,
+        "policy_violations": 0,
+        "budget_spent": 12.36
+      },
+      {
+        "correct_service_rate": 0.651,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 21,
+        "calibration_brier": 0.11023645252870923,
+        "policy_violations": 0,
+        "budget_spent": 12.9
+      },
+      {
+        "correct_service_rate": 0.719,
+        "healthy_windows_pct": 40.0,
+        "outage_blast_requests": 13,
+        "calibration_brier": 0.09039432547403414,
+        "policy_violations": 0,
+        "budget_spent": 13.52
+      },
+      {
+        "correct_service_rate": 0.665,
+        "healthy_windows_pct": 36.0,
+        "outage_blast_requests": 22,
+        "calibration_brier": 0.10897080015741821,
+        "policy_violations": 0,
+        "budget_spent": 13.42
+      },
+      {
+        "correct_service_rate": 0.677,
+        "healthy_windows_pct": 28.0,
+        "outage_blast_requests": 18,
+        "calibration_brier": 0.10979107116063856,
+        "policy_violations": 0,
+        "budget_spent": 12.92
+      },
+      {
+        "correct_service_rate": 0.608,
+        "healthy_windows_pct": 24.0,
+        "outage_blast_requests": 23,
+        "calibration_brier": 0.13479629886738473,
+        "policy_violations": 0,
+        "budget_spent": 13.48
+      },
+      {
+        "correct_service_rate": 0.677,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 20,
+        "calibration_brier": 0.11046901579176865,
+        "policy_violations": 0,
+        "budget_spent": 14.14
+      },
+      {
+        "correct_service_rate": 0.698,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 19,
+        "calibration_brier": 0.09887760117833212,
+        "policy_violations": 0,
+        "budget_spent": 14.07
+      },
+      {
+        "correct_service_rate": 0.691,
+        "healthy_windows_pct": 34.0,
+        "outage_blast_requests": 14,
+        "calibration_brier": 0.0991975786977593,
+        "policy_violations": 0,
+        "budget_spent": 13.36
+      },
+      {
+        "correct_service_rate": 0.634,
+        "healthy_windows_pct": 18.0,
+        "outage_blast_requests": 23,
+        "calibration_brier": 0.12373141862354275,
+        "policy_violations": 0,
+        "budget_spent": 12.78
+      },
+      {
+        "correct_service_rate": 0.674,
+        "healthy_windows_pct": 32.0,
+        "outage_blast_requests": 21,
+        "calibration_brier": 0.1061509880791304,
+        "policy_violations": 0,
+        "budget_spent": 13.59
+      },
+      {
+        "correct_service_rate": 0.713,
+        "healthy_windows_pct": 42.0,
+        "outage_blast_requests": 19,
+        "calibration_brier": 0.09737958156631434,
+        "policy_violations": 0,
+        "budget_spent": 13.68
+      },
+      {
+        "correct_service_rate": 0.661,
+        "healthy_windows_pct": 26.0,
+        "outage_blast_requests": 21,
+        "calibration_brier": 0.11372388672044922,
+        "policy_violations": 0,
+        "budget_spent": 13.68
+      },
+      {
+        "correct_service_rate": 0.638,
+        "healthy_windows_pct": 30.0,
+        "outage_blast_requests": 24,
+        "calibration_brier": 0.11526362815705232,
+        "policy_violations": 0,
+        "budget_spent": 13.26
+      },
+      {
+        "correct_service_rate": 0.67,
+        "healthy_windows_pct": 28.0,
+        "outage_blast_requests": 25,
+        "calibration_brier": 0.10707000852050401,
+        "policy_violations": 0,
+        "budget_spent": 13.89
+      }
+    ]
+  },
+  "hypotheses": {
+    "H1 C < B outage blast": "supported",
+    "H2 D < C Brier": "supported",
+    "H3 D > C healthy windows": "not supported",
+    "H3 D > E healthy windows": "supported"
+  }
+}

@@ -1,0 +1,61 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#edc184;--line:#253043;--mint:#67ebd2;--mono:11px ui-monospace,Consolas,monospace}
+body{background:#060913;color:#edf3fb;margin:0 auto;max-width:1800px;padding:0 3vw;font:15px system-ui,sans-serif}
+header,footer,.bar,.legend,.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:80px;border-bottom:1px solid var(--line)}
+.brand{font-weight:650;letter-spacing:.18em}
+.brand i,.brand i:before,.brand i:after{display:block;width:30px;height:30px;border:1px solid var(--gold);border-radius:50%;position:relative}
+.brand i:before,.brand i:after{content:"";position:absolute;inset:3px;width:20px;height:20px;border-radius:0}
+.brand i:after{transform:rotate(45deg)}
+small,footer,.legend,.badge,#seed,.timeline{font:var(--mono);letter-spacing:.09em;color:#97a8c0}
+header small{margin-right:auto;padding-left:20px}
+.badge{color:var(--mint)}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(310px,26vw,405px);gap:2vw;margin:3vh 0}
+.viewport{display:flex;flex-direction:column;min-width:0}
+h1{font:normal clamp(24px,2.3vw,40px) Georgia,serif;letter-spacing:-.025em;margin:0 auto 0 0}
+button,select{font:500 13px system-ui;color:inherit;border:1px solid #39465a;background:#101727;border-radius:7px;padding:10px 14px;cursor:pointer}
+button:hover,button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+#stage{position:relative;flex:1;min-height:490px;touch-action:pan-y;cursor:grab;isolation:isolate;background:radial-gradient(ellipse closest-side,#152338 0%,#0b1424 65%,transparent)}
+#stage:active{cursor:grabbing}
+#stage canvas,#model,#lines,#nodes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#model{opacity:.61}
+.node{pointer-events:auto;position:absolute;transform:translate(-50%,-50%);padding:0;border:0;background:none;width:32px;height:32px;border-radius:50%;color:var(--tint)}
+.node:before,.node:after{content:"";position:absolute;border-radius:50%;inset:6px;border:1px solid var(--tint);opacity:.65}
+.node:after{inset:11px;background:#fff;opacity:1;box-shadow:0 0 6px 2px var(--tint),0 0 var(--power) 7px var(--tint)}
+.node:hover:before,.node[aria-pressed=true]:before{inset:1px}
+.pill{position:absolute;transform:translateY(-50%);background:#0e182bea;backdrop-filter:blur(10px);border:1px solid #374456;border-left:2px solid var(--tint);border-radius:7px;padding:9px 11px;font-size:clamp(11px,1vw,14px);line-height:1.4}
+.legend{font-size:10px}
+aside{background:linear-gradient(140deg,#111b2c,#0a101c 70%);border:1px solid var(--line);padding:clamp(17px,1.7vw,30px);border-radius:16px;display:flex;flex-direction:column}
+aside small{color:var(--gold)}
+select{font:15px monospace;width:100%;margin:18px 0 8px;background:#080e19}
+#metrics{display:grid;flex:1}
+.metric{position:relative;padding:clamp(11px,1.9vh,24px) 0;border-bottom:1px solid var(--line);color:#afbed1;font-size:13px}
+.metric strong{display:block;margin-top:5px;font:500 27px ui-monospace,monospace;color:var(--tint);letter-spacing:-.05em}
+.metric canvas{position:absolute;right:0;bottom:16%;width:42%;height:34px}
+.timeline{padding-top:20px}
+#play{color:#10151e;background:var(--gold);font-weight:700;min-width:92px}
+#time{color:white}
+input{width:100%;margin:16px 0 5px;accent-color:var(--gold);cursor:pointer}
+footer{border-top:1px solid var(--line);padding:18px 0;font-size:10px;overflow-wrap:anywhere}
+#hash{text-align:right;letter-spacing:0}
+@media(max-width:900px){
+main{grid-template-columns:1fr}
+#stage{min-height:min(95vw,680px)}
+header small{display:none}
+#metrics{grid-template-columns:1fr 1fr;gap:0 20px}
+.metric canvas{width:34%}
+}
+@media(max-width:600px){
+header{height:60px}.brand{font-size:12px}.badge,.legend,footer{font-size:8px}
+.bar{gap:5px}button{padding:8px;font-size:11px}h1{font-size:21px}
+#stage{min-height:112vw}.pill{font-size:10px;padding:5px}
+.metric strong{font-size:21px}.metric canvas{display:none}
+footer{flex-direction:column}#hash{text-align:center}
+}
+
+@media(max-width:600px){
+.node{width:18px;height:18px}
+.node:before{inset:2px}
+.node:after{inset:6px;box-shadow:0 0 5px 1px var(--tint),0 0 var(--power) 2px var(--tint)}
+.pill{overflow-wrap:anywhere}
+}

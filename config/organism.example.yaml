@@ -1,0 +1,19 @@
+# JSON-compatible YAML. Use whole-line comments only.
+{
+  # Commands are identifiers only. Override with <FAMILY>_CLI in the environment.
+  # Implement a transport before enabling a provider. Keep credentials outside this file.
+  "providers": {
+    "mock": {"command": null},
+    "codex": {"command": "codex"},
+    "claude": {"command": "claude"},
+    "gemini": {"command": "gemini"},
+    "grok": {"command": "grok"},
+    "glm": {"command": "glm"},
+    "minimax": {"command": "minimax"}
+  },
+  # Initialize each pool once with QuotaAtlas.create(name, cap).
+  "quotas": {"offline": "0.50", "external": "0.00"},
+  # Exact channel identifiers. Supply a redaction_check callable in your application.
+  # Never mark an external transport as local.
+  "egress": {"allowlist": ["mock"], "trusted_local": ["mock"]}
+}

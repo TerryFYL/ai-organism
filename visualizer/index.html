@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Organism · Systems Anatomy</title>
+<link rel="stylesheet" href="stage.css">
+</head>
+<body>
+<header>
+  <div class="brand"><i></i>AI ORGANISM</div>
+  <small>LONGEVITY LAB &nbsp; / &nbsp; 02</small>
+  <span class="badge">● &nbsp; SYNTHETIC ONLY</span>
+</header>
+<main>
+  <section class="viewport">
+    <div class="bar">
+      <h1>Systems anatomy</h1>
+      <button id="reset" aria-label="Reset rotation" title="Reset rotation">↺</button>
+      <button id="labels" aria-pressed="false">Show All Labels</button>
+    </div>
+    <div id="stage">
+      <canvas id="diagram"></canvas>
+      <div id="model"></div>
+      <canvas id="contours"></canvas>
+      <svg id="lines" aria-hidden="true"></svg>
+      <div id="nodes"></div>
+    </div>
+    <div class="legend"><span>DRAG TO ROTATE</span><span>HOVER TO INSPECT &nbsp; · &nbsp; CLICK TO PIN</span></div>
+  </section>
+  <aside>
+    <div class="bar"><small>BENCHMARK PLAYBACK</small><span id="seed">SEED 00</span></div>
+    <select id="controller" aria-label="Controller">
+      <option>D_organism</option><option>E_classical_ewma</option><option>B_fixed_cooldown</option>
+    </select>
+    <div id="metrics"></div>
+    <div class="timeline">
+      <div class="bar"><button id="play">▶ &nbsp; Play</button><output id="time"></output></div>
+      <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Playback tick">
+      <div class="bar"><span>0</span><span>500</span><span>1000</span></div>
+    </div>
+  </aside>
+</main>
+<footer><span id="renderer">ANATOMICAL MESH</span><span id="hash"></span></footer>
+<script src="human_mesh_data.js"></script>
+<script src="telemetry_demo.js"></script>
+<script src="render.js"></script>
+<script src="cockpit.js"></script>
+</body>
+</html>
