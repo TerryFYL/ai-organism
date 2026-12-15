@@ -4,6 +4,10 @@
 
 **How long can an AI agent stay correct?**
 
+https://github.com/user-attachments/assets/c1b51b66-cdfa-4836-ab0d-4011711a9255
+
+**Two AI Agents. One Human Clipboard.** · 2:07 · English captions · [Download 1080p](https://media.githubusercontent.com/media/TerryFYL/ai-organism/3f2e23cb2877324511c24868a53109f40ae9904c/assets/X-B.mp4)
+
 ![Author: Peking University Medicine Postdoc](https://img.shields.io/badge/Author-Peking%20University%20Medicine%20Postdoc-871C36?labelColor=AD792C)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-D9B574?labelColor=121B26)](LICENSE)
 ![Python: 3.11+ | 0 Runtime Deps](https://img.shields.io/badge/Python-3.11%2B%20%7C%200%20Runtime%20Deps-53DACD?labelColor=121B26)
